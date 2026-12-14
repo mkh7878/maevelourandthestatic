@@ -9,16 +9,13 @@ title: Home
         <div class="col-12">
             <div class="row">
                 
-                <div class="col-12 px-0">
+                                <div class="col-12 px-0">
 
-                
-
-
+                </div>
 
             </div>
+        </div>
 
-</div>
-</div>
 
 <div class="container-fluid">
     <div class="row" id="static-banner">
@@ -28,11 +25,11 @@ title: Home
                 
             </div>
             <div class="row" style="padding-top: 1vw; padding-bottom: 15vw;">
-                <div class="col-3">
+                <div class="col-1">
                 </div>
-                <div class="col-6">
+                <div class="col-10">
                     <div class="row">
-                <div class="col-sm-6 col-md-3 col-lg-3 col-6 col-centered">
+                <div class="col-sm-3 col-md-3 col-lg-3 col-6 col-centered">
                     <div class="holding-hover">
                         <div class="hover-outter">
                             <div class="hover-inner">     
@@ -74,15 +71,16 @@ title: Home
                 </div>
             </div>
             <!-- NEW SINGLE TEXT -->
-            <div class="row" style="padding-top:1000px;text-align:center;">
+            <div class="row desktop-only" style="padding-top:1000px;text-align:center;">
                 
-                <h1 style="font-size:6vw;">NEW SINGLE</h1>
-                <h1 style="font-size:12vw;color:#3d97c9;">BAD LUCK</h1>
-                <h2 style="font-size:3vw;">COMING SOON! - LISTEN TO A SAMPLE HERE:</h2>
+                <h1 style="font-size:50px;">NEW SINGLE</h1>
+                <h1 style="font-size:100px;color:#3d97c9;">BAD LUCK</h1>
+                <h2 style="font-size:30px;">COMING SOON! - LISTEN TO A SAMPLE HERE:</h2>
             
             </div>
+           
             <!-- MUSIC PLAYER -->
-            <div class="row"style="padding-top: 50px;">
+            <div class="desktop-only row"style="padding-top: 50px;">
 
                 <div class="container-fluid px-0">
                 <div class="music-player"id="music-player">
@@ -114,8 +112,9 @@ title: Home
                 </div>
                 </div>
 
-</div>
-            <div class="row"style="padding-top:4vw;">
+            </div>
+            <!-- DESCRIPTION -->
+            <div class="desktop-only row"style="padding-top:4vw;">
                 <div class="col-2"></div>
                 <div class="col-8"><p style="text-align: center;">Mae Velour and the Static is an indie rock band formed in California’s Mojave Desert. Drawing on decades of indie rock influences, their unapologetic, guitar-driven sound is matched by high-energy, entertaining live shows.
                 
@@ -125,7 +124,52 @@ title: Home
             
 </div>
 </div>
+
+
+
+<!-- ***************** -->
+<!-- MOBILE ONLY MUSIC SECTION -->
+ <!-- ***************** -->
+<div class="row">
+  <div class="mobile-only mobile-single-section col-12">
+
+    <!-- NEW SINGLE TEXT -->
+    <div class="mobile-single-headline">
+        <h1>NEW SINGLE</h1>
+        <h1 class="mobile-bad-luck">BAD LUCK</h1>
+        <h2>COMING SOON! <br>LISTEN TO A SAMPLE HERE:</h2>
+    </div>
+
+    <!-- MUSIC PLAYER -->
+    <div class="mobile-music-player">
+
+        <div class="mobile-track-info">
+            <h3>BAD LUCK</h3>
+            <p>MAE VELOUR AND THE STATIC</p>
+        </div>
+
+        <audio
+            controls
+            src="{{ '/assets/audio/song.m4a' | relative_url }}">
+        </audio>
+
+    </div>
+
+    <!-- DESCRIPTION -->
+    <div class="mobile-single-description">
+        <p>
+            Mae Velour and the Static is an indie rock band formed in California’s Mojave Desert. Drawing on decades of indie rock influences, their unapologetic, guitar-driven sound is matched by high-energy, entertaining live shows.
+        </p>
+    </div>
+
+</div>
+</div>
+
+
+
+<!-- ***************** -->
 <!-- VIDEOS -->
+ <!-- ***************** -->
 <div class="row">
 
         <div class="container-fluid px-0">
@@ -190,6 +234,8 @@ title: Home
 
 
 </div>
+</div>
+</div>
 
 <script>
      const sections = document.querySelectorAll('.section');
@@ -231,7 +277,7 @@ title: Home
 
 
 
-</div>
+
 
 <script>
 

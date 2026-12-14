@@ -15,6 +15,143 @@ p {
   margin-bottom: 20px;
 }
 
+/* MOBILE SINGLE SECTION */
+
+.mobile-single-section {
+    display: none;
+    background: #020202;
+    color: #fff;
+    width: 100%;
+
+    box-sizing: border-box;
+}
+
+/* HEADLINES */
+
+.mobile-single-headline {
+    text-align: center;
+    padding-bottom: 35px;
+}
+
+.mobile-single-headline h1 {
+    font-size: 32px;
+    font-weight: 400;
+    margin: 0;
+    color: #fff;
+    line-height: 1.2;
+}
+
+.mobile-single-headline .mobile-bad-luck {
+    font-size: clamp(55px, 15vw, 75px);
+    font-weight: 400;
+    color: #3d97c9;
+    line-height: 1.1;
+    margin: 10px 0;
+}
+
+.mobile-single-headline h2 {
+    font-size: 16px;
+    font-weight: 400;
+    color: #fff;
+    margin-top: 15px;
+    line-height: 1.5;
+}
+
+/* MUSIC PLAYER */
+
+.mobile-music-player {
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px 15px;
+    background: #3d97c9;
+    box-sizing: border-box;
+}
+
+.mobile-track-info {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.mobile-track-info h3 {
+    font-size: 20px;
+    color: #fff;
+    margin: 0 0 5px;
+}
+
+.mobile-track-info p {
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #fff;
+    margin: 0;
+}
+
+.mobile-music-player audio {
+    display: block;
+    width: 100%;
+}
+
+/* DESCRIPTION */
+
+.mobile-single-description {
+    max-width: 500px;
+    margin: 35px auto 0;
+    text-align: center;
+    padding-bottom:30px;
+}
+
+.mobile-single-description p {
+    font-size: 20px;
+    line-height: 1.8;
+    color: #fff;
+    margin: 0;
+}
+
+/* MOBILE VISIBILITY */
+
+@media screen and (max-width: 768px) {
+    .mobile-single-section {
+        display: block !important;
+    }
+}
+
+
+
+
+/* DESCRIPTION */
+
+.mobile-band-description {
+    text-align: center;
+    padding: 0 5px;
+}
+
+.mobile-band-description p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #bdbdbd;
+    font-weight: 400;
+}
+
+/* MOBILE VISIBILITY */
+
+@media screen and (max-width: 768px) {
+
+    .mobile-music-section {
+        display: block !important;
+    }
+
+}
+
+
+@media screen and (max-width: 768px) {
+    .desktop-only {
+        display: none !important;
+    }
+
+    .mobile-only {
+        display: block !important;
+    }
+}
+
 .site-header {
     background-color: #3d97c9;
     color:#fff;
@@ -106,15 +243,32 @@ h2 a:hover {
 
 #static-banner {
     background-image: url('../images/static-hero.png');
-    background-size: cover; /* Cover the entire area */
-    background-position: center; /* Center the image */
-    background-repeat: no-repeat; /* Prevent repeating */
-    min-height: 1858px; /* Set a height or use padding to control size */
-    display: flex; /* Optional: to align content */
-    align-items: top; /* Optional: vertical center content */
-    justify-content: center; /* Optional: horizontal center content */
-    color: #fff; /* Optional: text color for better visibility */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: top;
+    justify-content: center;
+    color: #fff;
     background-color: #3d97c9;
+}
+
+@media screen and (min-width: 769px) {
+    #static-banner {
+        min-height: 1858px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    #static-banner {
+        background-image: url('../images/static-hero-mobile.png');
+        background-size: contain;
+        background-position: center top;
+        background-repeat: no-repeat;
+        background-color: #020202;
+        min-height:600px
+    
+    }
 }
 
 /* STYLING FOR THE ANIMATED OUTLINE EFFECT ON HOVER */
