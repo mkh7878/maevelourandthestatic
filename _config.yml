@@ -22,10 +22,9 @@ title: Mae Velour and the Static
 email: maevelour@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
  Mae Velour and the Static is an indie rock band formed in California’s Mojave Desert. Drawing on decades of indie rock influences, their unapologetic, guitar-driven sound is matched by high-energy, entertaining live shows.
-baseurl: "/maevelourandthestatic"
-url: "https://mkh7878.github.io"
-twitter_username: jekyllrb
-github_username:  jekyll
+baseurl: ""
+url: "https://maevelourandthestatic.com"
+
 
 # Build settings
 theme: minima
