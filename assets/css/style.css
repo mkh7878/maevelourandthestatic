@@ -1,0 +1,246 @@
+body {
+  font-family: "futura-pt", sans-serif;
+  font-weight: 400;
+  font-size: 2vw;
+  background-color: #020202;
+  text-align: center;
+}
+
+p {
+  font-family: "libre-baskerville", serif;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 2;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.site-header {
+    background-color: #3d97c9;
+    color:#fff;
+    padding: 10px 10px;
+    text-align: center;
+    font-family: "futura-pt", Futura, sans-serif;
+  }
+  .site-footer {
+    background-color: #020202;
+    font-size: 12px;
+    text-align: center;
+  }
+
+h1 {
+    font-family: "futura-pt", Futura, sans-serif;
+    font-size: 10vw;
+    font-weight: 500;
+    margin: 0;
+  }
+
+h2 {
+    font-family: "futura-pt", Futura, sans-serif;
+    font-size: 5vw;
+    font-weight: 400;
+    margin: 10px 0 0;
+  }
+
+  h4 {
+    font-family: "futura-pt", Futura, sans-serif;
+    font-size: 8vw;
+    font-weight: 400;
+    margin: 10px 0 0;
+  }
+
+  h2 a {
+  font-family: "futura-pt", Futura, sans-serif;
+  color: #ffffff!important;
+  text-decoration: none!important;
+}
+
+h2 a:hover {
+  color: #ffffff!important;
+  text-decoration: none!important;
+}
+
+
+.music-player {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 30px;
+  background-color: #3d97c9;
+  color: white;
+  font-family: "futura-pt", Futura, sans-serif;
+}
+
+.play-button {
+  border: none;
+  background: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.track-info {
+  min-width: 150px;
+}
+
+.track-info h3 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.track-info p {
+  font-size: 13px;
+  margin: 0;
+}
+
+.progress-bar {
+  flex-grow: 1;
+  cursor: pointer;
+  accent-color: white;
+}
+
+.music-player span {
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+#static-banner {
+    background-image: url('/assets/images/static-hero.png');
+    background-size: cover; /* Cover the entire area */
+    background-position: center; /* Center the image */
+    background-repeat: no-repeat; /* Prevent repeating */
+    min-height: 1858px; /* Set a height or use padding to control size */
+    display: flex; /* Optional: to align content */
+    align-items: top; /* Optional: vertical center content */
+    justify-content: center; /* Optional: horizontal center content */
+    color: #fff; /* Optional: text color for better visibility */
+    background-color: #3d97c9;
+}
+
+/* STYLING FOR THE ANIMATED OUTLINE EFFECT ON HOVER */
+
+.holding-hover {
+    
+}
+.hover-outter {
+    position: relative;
+    width: auto;
+    max-width: 200px;
+    padding-top: 1px;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    color: #fff;
+    text-align: center;
+    cursor: pointer;
+    overflow: hidden; /* Ensure no overflow of pseudo-elements */
+}
+
+.col-centered {
+    display: flex;
+    justify-content: center; /* Centers horizontally */
+    align-items: center; /* Centers vertically */
+    height: 100%; /* Ensure column has height (may need to adjust depending on layout) */
+}
+
+
+/* Create the top border using ::before */
+.hover-outter::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background-color: white;
+    transform: translateX(100%); /* Start off-screen to the right */
+    transition: transform 0.4s ease-in-out;
+}
+
+/* Create the bottom border using ::after */
+.hover-outter::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background-color: white;
+    transform: translateX(-100%); /* Start off-screen to the left */
+    transition: transform 0.4s ease-in-out;
+}
+
+/* Hover effect: Slide the borders in */
+.hover-outter:hover::before {
+    transform: translateX(0); /* Slide in from right */
+}
+
+.hover-outter:hover::after {
+    transform: translateX(0); /* Slide in from left */
+}
+
+
+.hover-inner {
+    position: relative;
+    padding: 10px;
+    overflow: hidden; 
+}
+
+/* Create the border animation using ::before */
+.hover-inner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1px; /* Set width of the border */
+    height: 100%; /* Cover the full height of the container */
+    background-color: white;
+    transform: translateY(-100%); /* Start off-screen above the container */
+    transition: transform 0.4s ease-in-out;
+}
+
+/* Hover effect: Slide the border down */
+.hover-inner:hover::before {
+    transform: translateY(0); /* Slide in from top to bottom */
+}
+
+/* Create the border animation using ::before */
+.hover-inner::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 1px; /* Set width of the border */
+    height: 100%; /* Cover the full height of the container */
+    background-color: white;
+    transform: translateY(100%); /* Start off-screen BELOW the container */
+    transition: transform 0.4s ease-in-out;
+}
+
+/* Hover effect: Slide the border down */
+.hover-inner:hover::after {
+    transform: translateY(0); /* Slide in from top to bottom */
+}
+
+.hover-inner a {
+  color:#fff;
+  text-decoration: none;
+}
+
+
+.video-container {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.video-container iframe {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  border: 0;
+}
+
+
