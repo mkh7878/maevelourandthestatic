@@ -20,6 +20,48 @@ title: Home
 <div class="container-fluid">
     <div class="row" id="static-banner">
         <div class="col-12">
+          <!-- MUSIC PLAYER -->
+            <div class="row"style="padding-top: 50px;">
+
+                <div class="container-fluid px-0">
+                <div class="music-player"id="music-player">
+
+                    <button id="play-button" class="play-button" aria-label="Play">
+                    ▶
+                    </button>
+
+                    <div class="track-info">
+                    <h3>BAD LUCK</h3>
+                    <p>MAE VELOUR AND THE STATIC</p>
+                    </div>
+
+                    <span id="current-time">0:00</span>
+
+                    <input
+                    type="range"
+                    id="progress"
+                    class="progress-bar"
+                    value="0"
+                    min="0"
+                    max="100"
+                    >
+
+                    <span id="duration">0:00</span>
+
+                    <audio id="audio" src="{{ '/assets/audio/song.m4a' | relative_url }}"></audio>
+
+                </div>
+                </div>
+
+            </div>
+            <!-- NEW SINGLE TEXT -->
+            <div class="row desktop-only" style="background-color:#3d97c9;1000px;text-align:center;">
+                
+                <h1 style="font-size:50px;">NEW SINGLE</h1>
+                <h1 style="font-size:100px;color:#fff;">BAD LUCK</h1>
+                <h2 style="font-size:30px;">LISTEN NOW</h2>
+            
+            </div>
             <div class="row" style="padding-top: 0px;">
                 <div class="col-1 col-sm-2 col-md-3 col-lg-3"></div>
                 
@@ -65,56 +107,19 @@ title: Home
                             </div>
                         </div>
                     </div>
+                    
                 
                 
                 </div>
                 </div>
             </div>
-            <!-- NEW SINGLE TEXT -->
-            <div class="row desktop-only" style="padding-top:1000px;text-align:center;">
-                
-                <h1 style="font-size:50px;">NEW SINGLE</h1>
-                <h1 style="font-size:100px;color:#3d97c9;">BAD LUCK</h1>
-                <h2 style="font-size:30px;">COMING SOON! - LISTEN TO A SAMPLE HERE:</h2>
+            <!-- STREAMING SONG -->
+              
             
-            </div>
            
-            <!-- MUSIC PLAYER -->
-            <div class="desktop-only row"style="padding-top: 50px;">
-
-                <div class="container-fluid px-0">
-                <div class="music-player"id="music-player">
-
-                    <button id="play-button" class="play-button" aria-label="Play">
-                    ▶
-                    </button>
-
-                    <div class="track-info">
-                    <h3>BAD LUCK</h3>
-                    <p>MAE VELOUR AND THE STATIC</p>
-                    </div>
-
-                    <span id="current-time">0:00</span>
-
-                    <input
-                    type="range"
-                    id="progress"
-                    class="progress-bar"
-                    value="0"
-                    min="0"
-                    max="100"
-                    >
-
-                    <span id="duration">0:00</span>
-
-                    <audio id="audio" src="{{ '/assets/audio/song.m4a' | relative_url }}"></audio>
-
-                </div>
-                </div>
-
-            </div>
+           
             <!-- DESCRIPTION -->
-            <div class="desktop-only row"style="padding-top:4vw;">
+            <div class="row"style="padding-top:4vw;">
                 <div class="col-2"></div>
                 <div class="col-8"><p style="text-align: center;">Mae Velour and the Static is an indie rock band formed in California’s Mojave Desert. Drawing on decades of indie rock influences, their unapologetic, guitar-driven sound is matched by high-energy, entertaining live shows.
                 
@@ -127,43 +132,7 @@ title: Home
 
 
 
-<!-- ***************** -->
-<!-- MOBILE ONLY MUSIC SECTION -->
- <!-- ***************** -->
-<div class="row">
-  <div class="mobile-only mobile-single-section col-12">
 
-    <!-- NEW SINGLE TEXT -->
-    <div class="mobile-single-headline">
-        <h1>NEW SINGLE</h1>
-        <h1 class="mobile-bad-luck">BAD LUCK</h1>
-        <h2>COMING SOON! <br>LISTEN TO A SAMPLE HERE:</h2>
-    </div>
-
-    <!-- MUSIC PLAYER -->
-    <div class="mobile-music-player">
-
-        <div class="mobile-track-info">
-            <h3>BAD LUCK</h3>
-            <p>MAE VELOUR AND THE STATIC</p>
-        </div>
-
-        <audio
-            controls
-            src="{{ '/assets/audio/song.m4a' | relative_url }}">
-        </audio>
-
-    </div>
-
-    <!-- DESCRIPTION -->
-    <div class="mobile-single-description">
-        <p>
-            Mae Velour and the Static is an indie rock band formed in California’s Mojave Desert. Drawing on decades of indie rock influences, their unapologetic, guitar-driven sound is matched by high-energy, entertaining live shows.
-        </p>
-    </div>
-
-</div>
-</div>
 
 
 
@@ -173,6 +142,18 @@ title: Home
 <div class="row">
 
         <div class="container-fluid px-0">
+  <div class="row">
+    <div class="col-12">
+      <div class="ratio ratio-16x9 shadow rounded overflow-hidden">
+                <iframe
+                    src="https://www.youtube.com/embed/AQGCXiyjFtY"
+                    title="YouTube Live Stream"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                </iframe>
+            </div>
+    </div>
+  </div>
   <div class="row g-0">
     <!-- WILD SIDE AT Z CLUB -->
     <div class="col-12">
@@ -193,7 +174,7 @@ title: Home
       <div class="video-container">
         <iframe
           src="https://www.youtube.com/embed/1TopgvNkWlc"
-          title="No Goodbyes: Mae Velour and the Static live at Z Club"
+          title="DO ME WRONG: Mae Velour and the Static"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
           allowfullscreen>
         </iframe>
@@ -204,8 +185,8 @@ title: Home
         <!-- ACOUSTIC PAINT IT BLUE -->
               <div class="video-container">
         <iframe
-          src="https://www.youtube.com/embed/wTBaNb_E-j0"
-          title="No Goodbyes: Mae Velour and the Static live at Z Club"
+          src="https://www.youtube.com/embed/8CyoXXVFnCY"
+          title="Paint it Blue: Mae Velour and the Static Acoustic at Frontier Cafe"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
           allowfullscreen>
         </iframe>
@@ -217,7 +198,7 @@ title: Home
               <div class="video-container">
         <iframe
           src="https://www.youtube.com/embed/gjzdX5Cyvjk"
-          title="No Goodbyes: Mae Velour and the Static live at Z Club"
+          title="Wild Side: Mae Velour and the Static live at the Palms Wonder Valley"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
           allowfullscreen>
         </iframe>
